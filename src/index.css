@@ -1,0 +1,37 @@
+@import 'tailwindcss';
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@theme {
+	--color-primary: #0f9d8a;
+	--color-primary-dark: #08796c;
+
+	--color-accent: #f7a742;
+
+	--color-heading: #12263f;
+	--color-body: #6b7280;
+
+	--color-background: #fafbfc;
+	--color-card: #ffffff;
+
+	--color-border: #e7eef2;
+
+	--shadow-card: 0 10px 30px rgba(0, 0, 0, 0.04);
+
+	--radius-card: 24px;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: 'Inter', sans-serif;
+	background: #fafbfc;
+	overflow-x: hidden;
+}
+
+img {
+	display: block;
+	max-width: 100%;
+}
